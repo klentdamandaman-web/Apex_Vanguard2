@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="B-SMART Client Appointment Manager by Apex Vanguard.">
+<title>Home | B-SMART</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img src="logo.svg" alt="B-SMART logo" width="44" height="44"><span><strong>B-SMART</strong><small>Business Scheduling &amp; Reservation</small></span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="booking.html">Book Appointment</a></li>
+        <li class="nav-item"><a class="nav-link" href="dashboard.html">Owner Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="info.html">Business Info</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main>
+
+<section class="container">
+  <div class="hero"><div class="row align-items-center g-4">
+    <div class="col-lg-6"><span class="badge-soft">Apex Vanguard &bull; Client Appointment Manager</span>
+      <h1 class="mt-3">Effortless Scheduling for Small Businesses</h1>
+      <p class="lead">B-SMART replaces manual scheduling with a simple web-based appointment manager where customers can view services, choose an open time slot, and submit an appointment.</p>
+      <a href="booking.html" class="btn btn-amber btn-lg me-2 mb-2">Book an Appointment</a><a href="services.html" class="btn btn-outline-indigo btn-lg mb-2">View Services</a></div>
+    <div class="col-lg-6 text-center"><img class="hero-img" src="hero.svg" alt="Calendar showing a confirmed appointment" width="480" height="360"></div>
+  </div></div>
+</section>
+<section class="section"><div class="container">
+  <div class="row g-4 text-center">
+    <div class="col-6 col-md-3"><div class="card p-3"><h2 class="text-primary mb-0"><span class="count" data-to="5">0</span></h2><small>Services offered</small></div></div>
+    <div class="col-6 col-md-3"><div class="card p-3"><h2 class="text-primary mb-0"><span class="count" data-to="8">0</span></h2><small>Daily time slots</small></div></div>
+    <div class="col-6 col-md-3"><div class="card p-3"><h2 class="text-primary mb-0"><span class="count" data-to="6">0</span></h2><small>Days open per week</small></div></div>
+    <div class="col-6 col-md-3"><div class="card p-3"><h2 class="text-primary mb-0" id="upcoming">0</h2><small>Confirmed bookings</small></div></div>
+  </div>
+</div></section>
+<section class="section pt-0"><div class="container">
+  <h2 class="text-center mb-4">What B-SMART Does</h2>
+  <div class="row g-4">
+    <div class="col-md-4"><article class="card h-100 p-4 hover-lift"><div class="icon icon-indigo"><i class="fa-solid fa-list-check"></i></div><h3 class="h5">Service List</h3><p>Shows the services offered, their prices, and the time length of each service &mdash; searchable and filterable.</p><a href="services.html" class="stretched-link">Browse services &rarr;</a></article></div>
+    <div class="col-md-4"><article class="card h-100 p-4 hover-lift"><div class="icon icon-amber"><i class="fa-solid fa-calendar-plus"></i></div><h3 class="h5">Booking Form</h3><p>Customers enter their name and contact details, choose a service, date, and an available time slot.</p><a href="booking.html" class="stretched-link">Book now &rarr;</a></article></div>
+    <div class="col-md-4"><article class="card h-100 p-4 hover-lift"><div class="icon icon-green"><i class="fa-solid fa-table"></i></div><h3 class="h5">Owner Schedule</h3><p>The owner reviews booked clients, dates, times, and updates appointment status in one table.</p><a href="dashboard.html" class="stretched-link">Open dashboard &rarr;</a></article></div>
+  </div>
+</div></section>
+<section class="section pt-0"><div class="container">
+  <h2 class="text-center mb-4">How It Works</h2>
+  <div id="howCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators"><button type="button" data-bs-target="#howCarousel" data-bs-slide-to="0" class="active" aria-label="Step 1"></button><button type="button" data-bs-target="#howCarousel" data-bs-slide-to="1" aria-label="Step 2"></button><button type="button" data-bs-target="#howCarousel" data-bs-slide-to="2" aria-label="Step 3"></button><button type="button" data-bs-target="#howCarousel" data-bs-slide-to="3" aria-label="Step 4"></button></div>
+    <div class="carousel-inner">
+      <div class="carousel-item active"><div class="carousel-slide"><i class="fa-solid fa-hand-pointer"></i><h3>1. Choose a Service</h3><p class="mb-0">Review prices and durations, then pick the service you want.</p></div></div>
+      <div class="carousel-item"><div class="carousel-slide"><i class="fa-solid fa-calendar-day"></i><h3>2. Pick a Date &amp; Time</h3><p class="mb-0">Only open slots are selectable. Taken slots are disabled automatically.</p></div></div>
+      <div class="carousel-item"><div class="carousel-slide"><i class="fa-solid fa-pen-to-square"></i><h3>3. Enter Your Details</h3><p class="mb-0">Provide your name and contact number or email. The form validates everything.</p></div></div>
+      <div class="carousel-item"><div class="carousel-slide"><i class="fa-solid fa-circle-check"></i><h3>4. Get Confirmed</h3><p class="mb-0">See your confirmation instantly. Arrive 10 minutes before your slot.</p></div></div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#howCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
+    <button class="carousel-control-next" type="button" data-bs-target="#howCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>
+  </div>
+</div></section>
+<section class="section pt-0"><div class="container"><div class="card p-4"><div class="row align-items-center g-3">
+  <div class="col-md-6"><span class="tag">Project Team</span><h3 class="mt-2">Apex Vanguard</h3><p class="mb-0">Client Appointment Manager &mdash; Business Tools</p></div>
+  <div class="col-md-6"><ul class="list-group list-group-flush"><li class="list-group-item"><i class="fa-solid fa-user me-2 text-primary"></i>Sean Patrick G. Macuring</li><li class="list-group-item"><i class="fa-solid fa-user me-2 text-primary"></i>Klent C. Damandaman</li><li class="list-group-item"><i class="fa-solid fa-user me-2 text-primary"></i>Dondon B. Sarad</li></ul></div>
+</div></div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3"><h4>B-SMART</h4><p>Business Scheduling Manager &amp; Automated Reservation Tool by Apex Vanguard.</p></div>
+      <div class="col-md-6 col-lg-3"><h4>Team Apex Vanguard</h4><ul><li>Sean Patrick G. Macuring</li><li>Klent C. Damandaman</li><li>Dondon B. Sarad</li></ul></div>
+      <div class="col-md-6 col-lg-3"><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="booking.html">Book Appointment</a></li><li><a href="dashboard.html">Owner Dashboard</a></li><li><a href="info.html">Business Info</a></li></ul></div>
+      <div class="col-md-6 col-lg-3"><h4>References</h4><ul><li>Duckett, J. (2011). <em>HTML &amp; CSS</em>.</li><li><a href="https://getbootstrap.com/docs/5.3/" target="_blank" rel="noopener">Bootstrap 5 Docs</a></li><li><a href="https://api.jquery.com/" target="_blank" rel="noopener">jQuery API</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">MDN Web Docs</a></li></ul></div>
+    </div>
+    <p class="copyright mb-0">&copy; <span id="year">2026</span> B-SMART &bull; CIT16233Z Final Project &bull; Apex Vanguard</p>
+  </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
